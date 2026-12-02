@@ -1,0 +1,36 @@
+[
+ {
+  "id": "LH-0000061225",
+  "공고명": "[정정공고]익산평화 공공분양주택 추가 입주자모집(5년 무이자할부)",
+  "대분류": "분양주택",
+  "유형": "분양주택",
+  "지역": "전북특별자치도",
+  "공고일": "2026-12-02",
+  "마감일": "2026-12-07",
+  "상태": "공고중",
+  "URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061225&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+  "모바일URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061225&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+  "PAN_ID": "0000061225",
+  "SPL_INF_TP_CD": "050",
+  "CCR_CNNT_SYS_DS_CD": "02",
+  "UPP_AIS_TP_CD": "05",
+  "AIS_TP_CD": "05"
+ },
+ {
+  "id": "LH-2015122300021162",
+  "공고명": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)",
+  "대분류": "임대주택",
+  "유형": "영구임대",
+  "지역": "경상남도",
+  "공고일": "2026-12-02",
+  "마감일": "2026-12-16",
+  "상태": "공고중",
+  "URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+  "모바일URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+  "PAN_ID": "2015122300021162",
+  "SPL_INF_TP_CD": "062",
+  "CCR_CNNT_SYS_DS_CD": "03",
+  "UPP_AIS_TP_CD": "06",
+  "AIS_TP_CD": "09"
+ }
+]
