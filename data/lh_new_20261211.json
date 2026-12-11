@@ -1,0 +1,53 @@
+[
+ {
+  "id": "LH-2015122300021208",
+  "공고명": "[정정공고]전주시, 완주군 국민임대주택 예비입주자 모집 공고('26.9.15.)",
+  "대분류": "임대주택",
+  "유형": "국민임대",
+  "지역": "전북특별자치도",
+  "공고일": "2026-12-11",
+  "마감일": "2026-10-02",
+  "상태": "접수마감",
+  "URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+  "모바일URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+  "PAN_ID": "2015122300021208",
+  "SPL_INF_TP_CD": "062",
+  "CCR_CNNT_SYS_DS_CD": "03",
+  "UPP_AIS_TP_CD": "06",
+  "AIS_TP_CD": "07"
+ },
+ {
+  "id": "LH-0000061220",
+  "공고명": "시흥거모 A-10블록 공공분양주택 입주자모집공고",
+  "대분류": "분양주택",
+  "유형": "분양주택",
+  "지역": "경기도",
+  "공고일": "2026-12-11",
+  "마감일": "2027-01-05",
+  "상태": "공고중",
+  "URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+  "모바일URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+  "PAN_ID": "0000061220",
+  "SPL_INF_TP_CD": "050",
+  "CCR_CNNT_SYS_DS_CD": "02",
+  "UPP_AIS_TP_CD": "05",
+  "AIS_TP_CD": "05"
+ },
+ {
+  "id": "LH-2015122300021201",
+  "공고명": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
+  "대분류": "임대주택",
+  "유형": "국민임대",
+  "지역": "경기도",
+  "공고일": "2026-12-11",
+  "마감일": "2026-12-16",
+  "상태": "공고중",
+  "URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+  "모바일URL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+  "PAN_ID": "2015122300021201",
+  "SPL_INF_TP_CD": "062",
+  "CCR_CNNT_SYS_DS_CD": "03",
+  "UPP_AIS_TP_CD": "06",
+  "AIS_TP_CD": "07"
+ }
+]
